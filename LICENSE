@@ -1,0 +1,53 @@
+Business Source License 1.1
+
+Parameters
+
+Licensor:             sc813
+Licensed Work:        JobHunt Agent
+                      Copyright (c) 2026 sc813. All rights reserved.
+Additional Use Grant: None
+Change Date:          2029-08-18
+Change License:       MIT License
+
+-------------------------------------------------------------------------------
+
+Terms
+
+The Licensor hereby grants you the right to view and read the source code of
+the Licensed Work for personal, non-commercial evaluation purposes only.
+
+You may NOT, without explicit written permission from the Licensor:
+
+  1. Copy, clone, download, or reproduce the Licensed Work or any portion of it.
+  2. Fork, redistribute, sublicense, or publish the Licensed Work or any
+     derivative thereof.
+  3. Use the Licensed Work, in whole or in part, to build, run, or host any
+     product, service, or tool — whether commercial or non-commercial.
+  4. Modify, adapt, translate, or create derivative works based on the
+     Licensed Work.
+  5. Remove or alter any copyright, license, or attribution notices.
+
+Permitted Contributors
+
+Only individuals explicitly listed as contributors by the Licensor in the
+repository's CONTRIBUTORS file may submit modifications. All contributions
+remain the intellectual property of the Licensor unless otherwise agreed
+in writing.
+
+No Warranty
+
+THE LICENSED WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+IN NO EVENT SHALL THE LICENSOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH THE LICENSED WORK.
+
+Change Date
+
+On the Change Date (2029-08-18), this license automatically converts to the
+Change License (MIT License), at which point the standard MIT terms apply.
+
+-------------------------------------------------------------------------------
+
+For permissions beyond the scope of this license, contact the Licensor at
+the repository listed in the project README.

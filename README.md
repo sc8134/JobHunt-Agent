@@ -4,6 +4,16 @@
   <img src="docs/logo.svg" width="140" alt="JobHunt Agent logo" />
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/license-BUSL--1.1-orange" alt="License: BUSL-1.1" />
+  <img src="https://img.shields.io/badge/view--only-no%20clone-red" alt="No Clone" />
+  <img src="https://img.shields.io/badge/contributions-by%20invitation-blue" alt="Contributions by invitation" />
+</p>
+
+> **License notice:** This project is source-available under the [Business Source License 1.1](./LICENSE).
+> You may **view** the code. You may **not** clone, fork, copy, redistribute, or use it in any project
+> without explicit written permission from the author.
+
 A job search agent built with LangGraph, spaCy, and sentence-transformers. You paste a resume and a goal, and it finds, ranks, and writes cover letters for the best matches — no LLM API key required.
 
 ## How it works
