@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <!-- Sky gradient: deep sky blue at top → soft warm white at horizon -->
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#b8e4f9"/>
+      <stop offset="55%"  stop-color="#ddf1fd"/>
+      <stop offset="100%" stop-color="#fef6f0"/>
+    </linearGradient>
+
+    <!-- Distant mountain gradient -->
+    <linearGradient id="mtn-far" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#a8d4ee"/>
+      <stop offset="100%" stop-color="#c8e8f6"/>
+    </linearGradient>
+
+    <!-- Mid mountain gradient -->
+    <linearGradient id="mtn-mid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#7bbcdc"/>
+      <stop offset="100%" stop-color="#aad6ef"/>
+    </linearGradient>
+
+    <!-- Near mountain gradient — coral/terracotta warmth -->
+    <linearGradient id="mtn-near" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#e8956a"/>
+      <stop offset="60%"  stop-color="#f2b08a"/>
+      <stop offset="100%" stop-color="#fcd5bb"/>
+    </linearGradient>
+
+    <!-- Foreground ground -->
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#fde8d8"/>
+      <stop offset="100%" stop-color="#fef6f0"/>
+    </linearGradient>
+
+    <!-- Snow caps -->
+    <linearGradient id="snow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#e8f6fd" stop-opacity="0.6"/>
+    </linearGradient>
+
+    <!-- Mist layer -->
+    <linearGradient id="mist" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%"  stop-color="#ddf1fd" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Sun glow -->
+    <radialGradient id="sun-glow" cx="72%" cy="18%" r="28%">
+      <stop offset="0%"   stop-color="#fff5e0" stop-opacity="0.9"/>
+      <stop offset="40%"  stop-color="#ffe4b5" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#fde8d8" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Reflection glow on snow -->
+    <filter id="soft" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="2.5"/>
+    </filter>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="1440" height="900" fill="url(#sky)"/>
+
+  <!-- Sun glow -->
+  <ellipse cx="1030" cy="160" rx="260" ry="200" fill="url(#sun-glow)"/>
+
+  <!-- Sun disc -->
+  <circle cx="1035" cy="152" r="28" fill="#fff5d6" opacity="0.85"/>
+  <circle cx="1035" cy="152" r="20" fill="#fffaed" opacity="0.95"/>
+
+  <!-- ── Farthest mountains (very pale blue, atmospheric) ── -->
+  <path d="M0,560
+    C60,480 140,420 220,400
+    C300,380 340,440 400,420
+    C460,400 500,350 580,330
+    C660,310 700,380 760,360
+    C820,340 860,290 940,270
+    C1020,250 1060,320 1120,310
+    C1180,300 1220,260 1300,250
+    C1360,242 1400,280 1440,270
+    L1440,900 L0,900 Z"
+    fill="url(#mtn-far)" opacity="0.55"/>
+
+  <!-- ── Mid mountains (blue-grey, slightly closer) ── -->
+  <path d="M-20,620
+    C40,530 110,470 190,445
+    C270,420 310,490 380,465
+    C450,440 490,385 570,360
+    C650,335 700,405 770,382
+    C840,358 890,300 980,278
+    C1070,256 1110,330 1180,318
+    C1250,305 1300,258 1380,248
+    C1420,243 1440,265 1460,260
+    L1460,900 L-20,900 Z"
+    fill="url(#mtn-mid)" opacity="0.7"/>
+
+  <!-- Snow on mid mountains (blurred for softness) -->
+  <g filter="url(#soft)" opacity="0.7">
+    <path d="M570,360 L610,320 L650,360 Z" fill="url(#snow)"/>
+    <path d="M940,278 L985,232 L1030,278 Z" fill="url(#snow)"/>
+    <path d="M190,445 L235,400 L275,445 Z" fill="url(#snow)"/>
+  </g>
+
+  <!-- ── Mist band between layers ── -->
+  <rect x="0" y="430" width="1440" height="120" fill="url(#mist)"/>
+
+  <!-- ── Near mountains (warm coral/terracotta — the hero layer) ── -->
+  <!-- Left peak -->
+  <path d="M-40,900
+    C0,820 30,750 80,690
+    C130,630 160,660 200,620
+    C240,580 250,530 290,490
+    C330,450 360,480 390,500
+    C420,520 440,560 480,580
+    C520,600 550,620 580,660
+    C610,700 620,760 640,820
+    C660,880 670,900 680,900 Z"
+    fill="url(#mtn-near)" opacity="0.88"/>
+
+  <!-- Center-right major peak -->
+  <path d="M580,900
+    C600,840 630,760 680,690
+    C730,620 760,650 800,600
+    C840,550 860,490 910,450
+    C960,410 990,460 1020,490
+    C1050,520 1060,560 1090,590
+    C1120,620 1150,660 1180,720
+    C1210,780 1220,840 1240,900 Z"
+    fill="url(#mtn-near)" opacity="0.92"/>
+
+  <!-- Right shoulder -->
+  <path d="M1100,900
+    C1130,830 1170,760 1220,700
+    C1270,640 1300,670 1340,630
+    C1380,590 1400,540 1440,510
+    L1440,900 Z"
+    fill="url(#mtn-near)" opacity="0.8"/>
+
+  <!-- Snow caps on near peaks (sharp, clean) -->
+  <path d="M290,490 L330,440 L345,455 L360,435 L390,500 C370,490 350,472 330,468 Z"
+    fill="url(#snow)" opacity="0.9"/>
+  <path d="M910,450 L960,395 L978,412 L995,390 L1020,490
+    C995,478 970,458 948,454 Z"
+    fill="url(#snow)" opacity="0.9"/>
+
+  <!-- ── Foreground ground / valley floor ── -->
+  <path d="M0,900 L0,820
+    C100,800 200,795 300,800
+    C400,805 500,815 600,810
+    C700,805 800,798 900,802
+    C1000,806 1100,812 1200,808
+    C1300,804 1380,800 1440,795
+    L1440,900 Z"
+    fill="url(#ground)" opacity="0.6"/>
+
+  <!-- ── Atmospheric haze at very bottom (page blends into content) ── -->
+  <rect x="0" y="750" width="1440" height="150"
+    fill="url(#sky)" opacity="0.35"/>
+
+  <!-- Subtle cloud wisps -->
+  <ellipse cx="280"  cy="110" rx="110" ry="22" fill="white" opacity="0.35"/>
+  <ellipse cx="360"  cy="100" rx="70"  ry="16" fill="white" opacity="0.25"/>
+  <ellipse cx="700"  cy="85"  rx="130" ry="20" fill="white" opacity="0.28"/>
+  <ellipse cx="790"  cy="78"  rx="80"  ry="14" fill="white" opacity="0.2"/>
+  <ellipse cx="1180" cy="130" rx="100" ry="18" fill="white" opacity="0.3"/>
+  <ellipse cx="1260" cy="122" rx="60"  ry="12" fill="white" opacity="0.22"/>
+</svg>

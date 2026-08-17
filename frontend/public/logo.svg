@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" fill="none">
+  <defs>
+    <!-- Dark background gradient -->
+    <radialGradient id="bgGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1a2040"/>
+      <stop offset="100%" stop-color="#0f1117"/>
+    </radialGradient>
+
+    <!-- Brand blue glow -->
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6b84fa" stop-opacity="0.9"/>
+      <stop offset="60%" stop-color="#4f6ef7" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#3b55e6" stop-opacity="0.0"/>
+    </radialGradient>
+
+    <!-- Orbit ring gradient -->
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4f6ef7" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#7c3aed" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#4f6ef7" stop-opacity="0.2"/>
+    </linearGradient>
+
+    <!-- Node pulse gradient -->
+    <radialGradient id="nodeGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a5b4fc"/>
+      <stop offset="100%" stop-color="#4f6ef7"/>
+    </radialGradient>
+
+    <!-- Emerald accent -->
+    <radialGradient id="emeraldGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6ee7b7"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </radialGradient>
+
+    <!-- Drop shadow filter -->
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background circle -->
+  <circle cx="120" cy="120" r="116" fill="url(#bgGrad)" stroke="#2a3560" stroke-width="1.5"/>
+
+  <!-- Subtle inner ring -->
+  <circle cx="120" cy="120" r="95" stroke="#2a3560" stroke-width="0.75" stroke-dasharray="4 6" opacity="0.5"/>
+
+  <!-- Outer orbit ring -->
+  <ellipse cx="120" cy="120" rx="72" ry="72"
+    stroke="url(#ringGrad)" stroke-width="1.5"
+    stroke-dasharray="8 4"
+    opacity="0.7"
+    transform="rotate(-20 120 120)"/>
+
+  <!-- Core glow halo -->
+  <circle cx="120" cy="120" r="38" fill="url(#coreGlow)" opacity="0.35"/>
+
+  <!-- ── Brain / circuit icon center ── -->
+  <!-- Main brain outline shape using paths -->
+  <g filter="url(#softGlow)" transform="translate(120,118)">
+    <!-- Left lobe -->
+    <path d="M-6,-18 C-22,-20 -34,-10 -34,2 C-34,10 -28,16 -20,18
+             C-18,26 -10,30 -2,28 L-2,-16 Z"
+          fill="#1e2d5a" stroke="#4f6ef7" stroke-width="1.4" stroke-linejoin="round"/>
+    <!-- Right lobe -->
+    <path d="M6,-18 C22,-20 34,-10 34,2 C34,10 28,16 20,18
+             C18,26 10,30 2,28 L2,-16 Z"
+          fill="#1e2d5a" stroke="#4f6ef7" stroke-width="1.4" stroke-linejoin="round"/>
+    <!-- Center divide -->
+    <line x1="0" y1="-18" x2="0" y2="28" stroke="#4f6ef7" stroke-width="1" opacity="0.5"/>
+    <!-- Circuit lines left lobe -->
+    <path d="M-20,0 L-12,0 M-26,8 L-12,8 M-18,-8 L-12,-8"
+          stroke="#6b84fa" stroke-width="1.2" stroke-linecap="round" opacity="0.8"/>
+    <!-- Circuit lines right lobe -->
+    <path d="M20,0 L12,0 M26,8 L12,8 M18,-8 L12,-8"
+          stroke="#6b84fa" stroke-width="1.2" stroke-linecap="round" opacity="0.8"/>
+    <!-- Circuit nodes left -->
+    <circle cx="-20" cy="0" r="2" fill="#a5b4fc"/>
+    <circle cx="-26" cy="8" r="2" fill="#a5b4fc"/>
+    <circle cx="-18" cy="-8" r="2" fill="#a5b4fc"/>
+    <!-- Circuit nodes right -->
+    <circle cx="20" cy="0" r="2" fill="#a5b4fc"/>
+    <circle cx="26" cy="8" r="2" fill="#a5b4fc"/>
+    <circle cx="18" cy="-8" r="2" fill="#a5b4fc"/>
+  </g>
+
+  <!-- ── Orbital nodes (LangGraph agent nodes) ── -->
+  <!-- Top node — Resume -->
+  <g filter="url(#glow)">
+    <circle cx="120" cy="44" r="9" fill="#1e2d5a" stroke="#4f6ef7" stroke-width="1.5"/>
+    <!-- Document icon -->
+    <rect x="115.5" y="39" width="9" height="10" rx="1.5" fill="none" stroke="#6b84fa" stroke-width="1.2"/>
+    <line x1="117.5" y1="43" x2="122.5" y2="43" stroke="#6b84fa" stroke-width="1" stroke-linecap="round"/>
+    <line x1="117.5" y1="45.5" x2="122.5" y2="45.5" stroke="#6b84fa" stroke-width="1" stroke-linecap="round"/>
+  </g>
+
+  <!-- Right node — Search -->
+  <g filter="url(#glow)">
+    <circle cx="194" cy="88" r="9" fill="#1e2d5a" stroke="#7c3aed" stroke-width="1.5"/>
+    <!-- Search magnifier -->
+    <circle cx="192" cy="86" r="4" fill="none" stroke="#a78bfa" stroke-width="1.2"/>
+    <line x1="195" y1="89" x2="197.5" y2="91.5" stroke="#a78bfa" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Bottom-right node — Rank -->
+  <g filter="url(#glow)">
+    <circle cx="178" cy="162" r="9" fill="#1e2d5a" stroke="#10b981" stroke-width="1.5"/>
+    <!-- Bar chart icon -->
+    <rect x="172" y="159" width="3" height="6" rx="0.5" fill="#6ee7b7"/>
+    <rect x="176" y="156" width="3" height="9" rx="0.5" fill="#6ee7b7"/>
+    <rect x="180" y="161" width="3" height="4" rx="0.5" fill="#6ee7b7" opacity="0.7"/>
+  </g>
+
+  <!-- Bottom-left node — Cover Letter -->
+  <g filter="url(#glow)">
+    <circle cx="62" cy="162" r="9" fill="#1e2d5a" stroke="#f59e0b" stroke-width="1.5"/>
+    <!-- Pen icon -->
+    <path d="M58,165 L64,159 L67,162 L61,168 Z" fill="none" stroke="#fcd34d" stroke-width="1.2" stroke-linejoin="round"/>
+    <line x1="57" y1="167" x2="60" y2="166" stroke="#fcd34d" stroke-width="1" stroke-linecap="round"/>
+  </g>
+
+  <!-- Left node — Report -->
+  <g filter="url(#glow)">
+    <circle cx="46" cy="88" r="9" fill="#1e2d5a" stroke="#ef4444" stroke-width="1.5"/>
+    <!-- Chart line icon -->
+    <polyline points="41,92 44,87 47,89 50,84" fill="none" stroke="#fca5a5" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- ── Connecting lines (edges) from center to nodes ── -->
+  <g opacity="0.4" stroke-dasharray="3 3">
+    <line x1="120" y1="90" x2="120" y2="55" stroke="#4f6ef7" stroke-width="1"/>
+    <line x1="134" y1="96" x2="186" y2="93" stroke="#7c3aed" stroke-width="1"/>
+    <line x1="130" y1="128" x2="170" y2="155" stroke="#10b981" stroke-width="1"/>
+    <line x1="110" y1="128" x2="70" y2="155" stroke="#f59e0b" stroke-width="1"/>
+    <line x1="106" y1="96" x2="55" y2="93" stroke="#ef4444" stroke-width="1"/>
+  </g>
+
+  <!-- ── Text label ── -->
+  <text x="120" y="210"
+    font-family="Inter, system-ui, sans-serif"
+    font-size="15" font-weight="700"
+    fill="#e2e8f0"
+    text-anchor="middle"
+    letter-spacing="2">
+    JOBHUNT
+  </text>
+  <text x="120" y="226"
+    font-family="Inter, system-ui, sans-serif"
+    font-size="9.5" font-weight="500"
+    fill="#4f6ef7"
+    text-anchor="middle"
+    letter-spacing="4">
+    AGENT
+  </text>
+
+  <!-- Small sparkle accents -->
+  <circle cx="158" cy="54" r="1.5" fill="#6b84fa" opacity="0.7"/>
+  <circle cx="172" cy="68" r="1" fill="#a5b4fc" opacity="0.5"/>
+  <circle cx="68" cy="54" r="1.5" fill="#6b84fa" opacity="0.7"/>
+  <circle cx="56" cy="70" r="1" fill="#a5b4fc" opacity="0.5"/>
+  <circle cx="82" cy="188" r="1.5" fill="#4f6ef7" opacity="0.6"/>
+  <circle cx="158" cy="188" r="1.5" fill="#4f6ef7" opacity="0.6"/>
+</svg>
