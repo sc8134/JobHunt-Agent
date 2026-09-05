@@ -10,6 +10,8 @@ export interface JobResult {
   fit_score?: JobFitScore;
   fit_reason?: string;
   match_percentage?: number;
+  matched_skills: string[];
+  missing_skills: string[];
 }
 
 export interface CoverLetter {
@@ -25,12 +27,15 @@ export interface ResumeAnalysis {
   summary: string;
   key_strengths: string[];
   target_roles: string[];
+  companies: string[];
 }
 
 export interface JobSearchResponse {
   success: boolean;
   ranked_jobs: JobResult[];
   cover_letters: CoverLetter[];
+  resume_analysis?: ResumeAnalysis;
+  messages: string[];
   final_report: string;
   error?: string;
 }
